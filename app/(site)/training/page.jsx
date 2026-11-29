@@ -1,7 +1,7 @@
 export const metadata = {
   title: 'Customized Training for Enterprise Organizations',
   description:
-    'Customized AI-powered and digital marketing training for small teams and enterprise organizations, built on the book Business Transformation Through AI-Powered Marketing.',
+    'Custom AI and digital marketing training for small teams and large organizations, built on the book Business Transformation Through AI-Powered Marketing.',
   alternates: { canonical: '/training' },
 }
 

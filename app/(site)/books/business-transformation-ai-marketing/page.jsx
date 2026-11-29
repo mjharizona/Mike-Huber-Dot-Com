@@ -1,7 +1,7 @@
 export const metadata = {
   title: 'Business Transformation Through AI-Powered Marketing (2nd Edition)',
   description:
-    'The field guide for small businesses and marketing teams, by Mike Huber with Loren Ankarlo. 25 chapters on strategy, the customer journey, search, content, CRM, measurement, leading people and building an AI marketing system.',
+    'The field guide for small businesses and marketing teams, by Mike Huber with Loren Ankarlo: 25 chapters on building AI into strategy, search, content and more.',
   alternates: { canonical: '/books/business-transformation-ai-marketing' },
 }
 

@@ -2,7 +2,7 @@
 title: "What Should My Team Do in the First 90 Days of an AI Marketing Transformation?"
 date: "2027-02-22"
 excerpt: "A plan you start this week beats a perfect plan you start next quarter. Here's the 90-day sequence: set up, quick wins, first actions, then measure and review."
-description: "A practical 90-day plan for marketing teams starting an AI transformation: weeks 1-2 set up, weeks 3-4 quick wins, month 2 first actions, month 3 your first review."
+description: "A practical 90-day plan for marketing teams starting with AI: set up in weeks 1-2, quick wins in weeks 3-4, first actions in month 2, a review in month 3."
 author: "Mike Huber"
 tags: ["transformation", "90-day plan", "AI adoption", "quarterly review", "marketing teams"]
 cta: "/workshops"
