@@ -144,7 +144,7 @@ export default function Page() {
           </div>
           <div>
             <p className="lead">
-              Mike Huber brings more than 25 years in marketing and advertising and more than 15 years of conference speaking. Loren Ankarlo brings more than 35 years of leadership, facilitation and organizational change. The second edition updates their first book, <em>Business Transformation Through Digital Marketing</em>, for the AI era.
+              Mike Huber brings more than 25 years in marketing and advertising and more than 15 years of conference speaking. <a className="name-link" href="https://lorenankarlo.com/">Loren Ankarlo</a> brings more than 35 years of leadership, facilitation and organizational change. The second edition updates their first book, <em>Business Transformation Through Digital Marketing</em>, for the AI era.
             </p>
             <a className="text-link" href="/about">
               More about Mike<span className="arrow" aria-hidden="true">↗</span>

@@ -36,7 +36,7 @@ I believed every word of that. Then I spent the next six weeks doing the opposit
 
 **One reasonable yes at a time.** I've written about this before, so here's the short version.
 
-I started by updating my CV with AI. Then my website. Then Dan's business. Then the book Loren Ankarlo and I wrote in 2023. Then the interactive PDF, a website for the book, online tools, a field guide for every skill, facilitator's guides and training slides.
+I started by updating my CV with AI. Then my website. Then Dan's business. Then the book [Loren Ankarlo](https://lorenankarlo.com/) and I wrote in 2023. Then the interactive PDF, a website for the book, online tools, a field guide for every skill, facilitator's guides and training slides.
 
 Every one of those was a yes, and every one made sense. At the top of the stairs, I had one more idea: with all this material, we could do some consulting too. Sell the book, sell subscriptions to the website and do consulting. Three businesses.
 

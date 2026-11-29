@@ -17,7 +17,7 @@ tags: ["AI", "marketing workflow", "content", "training", "AI productivity"]
 
 <!-- toc -->
 
-In 2023, Loren Ankarlo and I published *Business Transformation Through Digital Marketing*. This fall we built the second edition, *Business Transformation Through AI-Powered Marketing*.
+In 2023, [Loren Ankarlo](https://lorenankarlo.com/) and I published *Business Transformation Through Digital Marketing*. This fall we built the second edition, *Business Transformation Through AI-Powered Marketing*.
 
 Six months vs. six weeks. That's the headline, and it's real. But speed isn't the part of building marketing with AI that changed my mind. I'll get to that.
 

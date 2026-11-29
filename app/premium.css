@@ -117,3 +117,6 @@
 .premium-site .pick:hover{border-color:var(--ink)}
 .premium-site .pick.on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);background:#fff}
 @media(max-width:640px){.premium-site .pick-grid{grid-template-columns:1fr}}
+
+/* Inline links to people's sites (Nov 29, 2026): underlined in bronze so they read as links. */
+.premium-site .name-link{text-decoration:underline;text-decoration-color:var(--bronze);text-underline-offset:4px}.premium-site .name-link:hover{color:var(--bronze)}
