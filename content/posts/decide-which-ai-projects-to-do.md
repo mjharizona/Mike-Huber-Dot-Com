@@ -36,7 +36,7 @@ Then the CV didn't match my website, so I rebuilt that. Under two hours.
 
 Then Dan called. He owns [Wild West Custom Pools](https://www.wildwestcustompools.com) in the Austin area, and we used AI to reposition his whole business.
 
-Then I thought about the book Loren Ankarlo and I published in 2023. It barely touched on AI. What if I updated it? That was the job. Realistically, I'd just update the book.
+Then I thought about the book [Loren Ankarlo](https://lorenankarlo.com/) and I published in 2023. It barely touched on AI. What if I updated it? That was the job. Realistically, I'd just update the book.
 
 But it was so easy to build the rest. The interactive PDF, rebuilt from the book's files. A website for the book. Online tools, because a PDF can't calculate and a website can. A field guide for every skill. A facilitator's guide for whoever teaches each one. Training slides with the script already in the notes.
 

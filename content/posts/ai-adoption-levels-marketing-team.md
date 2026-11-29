@@ -114,7 +114,7 @@ And if you're wondering whether the training time is worth it, put a number on w
 
 ### What is the AI fluency ladder?
 
-It's a four-level scale Loren Ankarlo and I use in our book: not started, experimenting, using regularly and integrated. It measures how AI is built into your team's work, not how talented anyone is.
+It's a four-level scale [Loren Ankarlo](https://lorenankarlo.com/) and I use in our book: not started, experimenting, using regularly and integrated. It measures how AI is built into your team's work, not how talented anyone is.
 
 ### What is the difference between using AI and integrating AI?
 

@@ -21,7 +21,7 @@ My new talk opens with a show of hands: How many of you worry that AI could take
 
 If you lead a marketing team, assume most of your people would raise theirs. Some will tell you. Many won't. The question of AI and marketing jobs is already in the room whether you bring it up or not.
 
-Here's how Loren Ankarlo and I think about answering it.
+Here's how [Loren Ankarlo](https://lorenankarlo.com/) and I think about answering it.
 
 ## Will AI replace marketing jobs?
 

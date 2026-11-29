@@ -157,7 +157,7 @@ export default function Page() {
               <p className="eyebrow">The three-day immersion</p>
               <h2>Fifteen modules. Use the ones that fit.</h2>
             </div>
-            <p>Mike leads the marketing, AI and channel sessions. Co-author Loren Ankarlo leads change, team dynamics and conflict, and some modules are co-led.</p>
+            <p>Mike leads the marketing, AI and channel sessions. Co-author <a className="name-link" href="https://lorenankarlo.com/">Loren Ankarlo</a> leads change, team dynamics and conflict, and some modules are co-led.</p>
           </div>
           {days.map((day) => (
             <div key={day.label} style={{ marginTop: 32 }}>
