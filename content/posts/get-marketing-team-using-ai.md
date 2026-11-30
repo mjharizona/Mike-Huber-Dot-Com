@@ -39,7 +39,7 @@ That matches what I've seen in my own work. On the second edition of our book, t
 **With one deliverable your team makes every month.** The monthly report, the blog post, the ad set, the client recap. Then:
 
 1. Time it the way you do it today.
-2. Write one CRAFT prompt for it: Context, Role, Ask, Format, Tighten.
+2. Write one CRAFT prompt for it: Context, Role, Ask, Format, Test. Put constraints under Ask. Test is your review of the output, not a request for AI to approve itself. Put constraints under Ask. Test is your review of the output, not a request for AI to approve itself.
 3. Save it where the team can find it.
 4. Name the person who checks and approves every draft.
 5. Time it again, and show the team what changed.
@@ -57,14 +57,14 @@ When the team sees its own before and after, you don't have to sell them on it.
 >
 > Role: Act as a senior marketer who builds repeatable AI workflows.
 >
-> Ask: Write one reusable CRAFT prompt that drafts this deliverable from our inputs.
+> Ask: Write one reusable CRAFT prompt that drafts this deliverable from our inputs. Constraints: Use CRAFT as Context, Role, Ask, Format and Test, with constraints under Ask and a separate human Test checklist. Use only our facts and example. Don't invent numbers. Keep the prompt under 250 words.
 >
 > Format: The prompt itself, with [brackets] for what changes each month, then a three-line checklist for the person who approves the draft.
 >
-> Tighten: Use only our facts and example. Don't invent numbers. Keep the prompt under 250 words.
->
 > Before you start, ask me any questions you need answered, and suggest ideas I may have missed.
 > ```
+>
+> **Test (you do this):** Run the reusable prompt on a sample task. Check facts, voice and constraints, then save the approved version with its owner and backup.
 >
 > Then use the [free First 90 Days Planner](https://marketingfieldguide.ai/templates/first-90-days?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=get-marketing-team-using-ai-try-this).
 

@@ -91,9 +91,8 @@ ${s.speed && typeof s.speed.score === 'number' ? `Mobile PageSpeed score: ${s.sp
 Ranked gaps: ${list.slice(0, 6).map((f) => `${f.title} (${f.area}, ${f.chapter})`).join(' | ') || 'none flagged'}
 
 Role: You are a seasoned marketing strategist who writes plain, practical advice for small business owners.
-Ask: Write their 90-day marketing plan, focused on the gaps most likely to bring in more leads. Fit it to their budget and timeline.
-Format: Three sections headed exactly "Month 1", "Month 2" and "Month 3". Under each, two to four lines that start with "- ". Each line is one specific action and ends with the matching chapter in parentheses, using the chapter numbers given above. Then a section headed "Not yet" with two lines starting "- " naming what to hold off on, and why.
-Tighten: Under 380 words. Short sentences, no hype. Don't invent facts, results or statistics about their business. Label any cost or time as an estimate. Include paid media only if it fits their budget. Don't mention Mike, an agency or a sales call. No markdown other than the "- " lines.`
+Ask: Write their 90-day marketing plan, focused on the gaps most likely to bring in more leads. Fit it to their budget and timeline. Constraints: Under 380 words. Short sentences, no hype. Don't invent facts, results or statistics about their business. Label any cost or time as an estimate. Include paid media only if it fits their budget. Don't mention Mike, an agency or a sales call. No markdown other than the "- " lines.
+Format: Three sections headed exactly "Month 1", "Month 2" and "Month 3". Under each, two to four lines that start with "- ". Each line is one specific action and ends with the matching chapter in parentheses, using the chapter numbers given above. Then a section headed "Not yet" with two lines starting "- " naming what to hold off on, and why.`
   try {
     const ctrl = new AbortController()
     const t = setTimeout(() => ctrl.abort(), 90_000)

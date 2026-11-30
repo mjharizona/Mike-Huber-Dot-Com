@@ -26,7 +26,7 @@ Before our workshop${a.workshopDate ? ` on ${a.workshopDate}` : ''} with Mike Hu
 
 ${l.team}
 
-It's confidential. It doesn't ask for your name or email. You'll get your own scores and a PDF to keep. Mike and Loren see only the team's combined results, and I see only the combined results too.
+It doesn't ask for your name or email. You'll get your own self-ratings and a PDF to keep. Reports combine responses, but leadership results can describe a single leader, and comments or small groups may be recognizable. Avoid identifying details. These ratings support discussion; they are not a validated diagnosis.
 
 Please finish it by [date].
 
@@ -82,7 +82,7 @@ export async function summarizeThemes(responses: Submission[]): Promise<Themes |
       .filter((t): t is string => !!t && t.trim().length > 2)
       .map((t, i) => `${i + 1}. ${t.replace(/\s+/g, ' ').slice(0, 1200)}`)
       .join('\n')
-  const prompt = `Context: ${responses.length} employees answered three open questions in a confidential, anonymous readiness survey before a marketing and AI workshop.
+  const prompt = `Context: ${responses.length} employees answered three open questions in a readiness survey that does not request names or email addresses before a marketing and AI workshop.
 Question A: "${OPEN[0].text}"
 ${block('q1') || '(no answers)'}
 
@@ -93,9 +93,8 @@ Question C: "${OPEN[2].text}"
 ${block('q3') || '(no answers)'}
 
 Role: You are a careful organizational consultant summarizing survey comments for the company's leader.
-Ask: Group the answers to each question into up to five themes.
-Format: Reply with JSON only, no other text: {"worries":[{"theme":"short label","detail":"one plain sentence","mentions":number}],"hopes":[...],"workshop":[...]}. "worries" is Question A, "hopes" is Question B, "workshop" is Question C. Sort each list by mentions, highest first.
-Tighten: Paraphrase. Never quote anyone's words, and leave out names, job titles, departments, customers or any detail that could identify a person. Skip a theme that only one person raised if it could identify them. Don't add anything that isn't in the answers. Use an empty list when a question has no answers.`
+Ask: Group the answers to each question into up to five themes. Constraints: Paraphrase. Never quote anyone's words, and leave out names, job titles, departments, customers or any detail that could identify a person. Skip a theme that only one person raised if it could identify them. Don't add anything that isn't in the answers. Use an empty list when a question has no answers.
+Format: Reply with JSON only, no other text: {"worries":[{"theme":"short label","detail":"one plain sentence","mentions":number}],"hopes":[...],"workshop":[...]}. "worries" is Question A, "hopes" is Question B, "workshop" is Question C. Sort each list by mentions, highest first.`
   try {
     const ctrl = new AbortController()
     const t = setTimeout(() => ctrl.abort(), 120_000)

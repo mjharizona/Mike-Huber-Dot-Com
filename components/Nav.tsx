@@ -16,13 +16,13 @@ const links: NavItem[] = [
   { href: '/about', label: 'About' },
   { href: '/work-with-me', label: 'Work With Me' },
   {
-    label: 'Speak & Train',
+    label: 'Speaking & Books',
     children: [
       { href: '/speaking', label: 'Speaking' },
-      { href: '/training', label: 'Training' },
       { href: '/content-marketing', label: 'Books By Mike' },
     ],
   },
+  { href: '/training', label: 'Training' },
   { href: '/website-packages', label: 'Website Packages' },
   { href: '/photography', label: 'Photography' },
   { href: '/testimonials', label: 'Testimonials' },

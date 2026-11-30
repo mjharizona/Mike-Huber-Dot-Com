@@ -106,14 +106,14 @@ To see what similar sites typically cost on the open market, try the free [websi
 >
 > Role: Act as a website project manager for small businesses.
 >
-> Ask: List what I need ready before anyone builds the site, and what I'm missing.
+> Ask: List what I need ready before anyone builds the site, and what I'm missing. Constraints: Don't write any site copy yet. Don't invent facts about my business; put anything you need from me in [brackets].
 >
 > Format: A checklist grouped by facts, proof, pages, forms and privacy, with what I have and what I still need.
 >
-> Tighten: Don't write any site copy yet. Don't invent facts about my business; put anything you need from me in [brackets].
->
 > Before you start, ask me any questions you need answered, and suggest ideas I may have missed.
 > ```
+>
+> **Test (you do this):** Check the list against your actual requirements and approved facts before sending it to a builder.
 >
 > Then use the [free website cost calculator](https://marketingfieldguide.ai/website-cost-calculator?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=ai-built-website-cost-small-business-try-this).
 

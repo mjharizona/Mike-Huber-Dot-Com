@@ -70,7 +70,7 @@ export default function ReadinessReport({ a, c, before, beforeDate, admin }: { a
         {!c.ready && (
           <div className="mt-5 rounded-xl bg-navy-50 p-4">
             <p className="text-navy-900 font-semibold">{c.n} of {MIN_RESPONSES} responses needed so far.</p>
-            <p className="text-gray-600 text-sm mt-1">To keep everyone&rsquo;s answers confidential, results appear once at least {MIN_RESPONSES} people have responded. Check back here: this page updates as people finish.</p>
+            <p className="text-gray-600 text-sm mt-1">Combined results appear once at least {MIN_RESPONSES} people have responded. Check back here: this page updates as people finish.</p>
           </div>
         )}
       </div>
@@ -229,7 +229,7 @@ export default function ReadinessReport({ a, c, before, beforeDate, admin }: { a
         </div>
       </>)}
 
-      <p className="text-xs text-gray-500">Confidential. Individual answers are never shown; the team breakdown appears only with at least {MIN_RESPONSES} team responses. Questions from Chapters 1 and 3 of <em>Business Transformation Through AI-Powered Marketing</em>, plus new questions on the ten disciplines, change readiness and AI ground rules.</p>
+      <p className="text-xs text-gray-500">Confidential. Individual response rows are not shown. A leadership group may contain one person; small groups or comments may still be recognizable. These are self-ratings, not a validated diagnosis. The team breakdown appears only with at least {MIN_RESPONSES} team responses. Questions from Chapters 1 and 3 of <em>Business Transformation Through AI-Powered Marketing</em>, plus new questions on the ten disciplines, change readiness and AI ground rules.</p>
     </div>
   )
 }

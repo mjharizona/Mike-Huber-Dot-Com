@@ -38,7 +38,7 @@ const days = [
     modules: [
       ['M13', 'Keep, Grow and Get Referred'],
       ['M14', 'Marketing Within the Rules'],
-      ['M15', 'Your AI Marketing System'],
+      ['M15', 'Your AI Marketing System and Agent Readiness'],
     ],
   },
 ]
@@ -54,10 +54,10 @@ const formats = [
 
 const leaveWith = [
   'A one-page strategy the whole team can read in two minutes',
-  'Your team’s AI fluency baseline, a skills heat map and a ranked gap list',
+  'A self-reported AI fluency baseline, work-sample checks, a skills heat map and a ranked gap list',
   'A SWOT with evidence, scored against three competitors',
-  'A customer journey map for one priority buyer, with the dead ends ranked',
-  'An AI visibility check of what ChatGPT, Gemini and Google say about you, with a fix for each gap',
+  'A customer journey map and transformation matrix, with evidence, unknowns and priority gaps',
+  'A sampled AI visibility check with recorded questions, dates and conditions, plus evidence-based content priorities',
   'Measures that tie to revenue, and a ranked list of what to do first',
   'A roadmap with named owners, and your first quarterly review on the calendar',
   'An AI usage policy and ground rules your people agreed to in the room',
@@ -75,7 +75,7 @@ export default function Page() {
             in the room, with your team.
           </h1>
           <p className="lead">
-            Facilitated workshops built from the book <em>Business Transformation Through AI-Powered Marketing</em>. Your people fill in the field guide with their own answers. AI helps draft. Your team decides. You leave with a plan that has owners and dates.
+            Facilitated workshops built from the book <em>Business Transformation Through AI-Powered Marketing</em>. Your people fill in the field guide with their own answers. AI helps draft. Your team decides. You leave with a plan that has owners and dates. Use CRAFT: Context, Role, Ask, Format and Test. Put constraints under Ask; people check the output before approving it.
           </p>
           <div className="actions">
             <a className="button bronze" href="/contact/?interest=workshop">
@@ -254,6 +254,13 @@ export default function Page() {
               The frameworks we use<span className="arrow" aria-hidden="true">↗</span>
             </a>
           </div>
+        </div>
+      </section>
+
+      <section className="section soft" id="agent-practicum">
+        <div className="wrap two-col">
+          <div><p className="eyebrow">Optional hands-on module</p><h2>Build, test and hand off a bounded agent.</h2></div>
+          <div><p className="lead">The book’s Chapter 25 capstone uses synthetic marketing data to distinguish a reusable skill, a copilot, automation and an agent. Work through a source pack, limited tool permissions, an answer key, failure tests and a runbook.</p><p>Agree on the owner, backup, human approvals and fallback before any live pilot. A working demo or a high self-rating does not establish production readiness. Scope and timing are agreed in the workshop proposal.</p><p>For planning sessions, use colored sticky notes on the transformation matrix to surface assumed work, confirmed gaps and ideas. Transfer the agreed priorities into the matrix and action list with owners, dates and measures.</p></div>
         </div>
       </section>
 

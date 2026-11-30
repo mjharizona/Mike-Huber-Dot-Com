@@ -98,14 +98,14 @@ The buyer who isn't ready this season may be ready next spring. Without a simple
 >
 > Role: Act as a conversion consultant for small businesses.
 >
-> Ask: Rank the seven leaks (forms, reply speed, next steps, reviews, AI answers, follow-up, tracking) by what they're likely costing us.
+> Ask: Rank the seven leaks (forms, reply speed, next steps, reviews, AI answers, follow-up, tracking) by what they're likely costing us. Constraints: Use only my numbers and notes. Show your math. Mark anything you're guessing.
 >
 > Format: A table: leak, what I found, likely cost, the fix and who should own it. Then the top three to fix first.
 >
-> Tighten: Use only my numbers and notes. Show your math. Mark anything you're guessing.
->
 > Before you start, ask me any questions you need answered, and suggest ideas I may have missed.
 > ```
+>
+> **Test (you do this):** Recalculate each estimate from your records. Treat missing information as unknown and choose a gap you can verify.
 >
 > Then use the [free lead value calculator](https://marketingfieldguide.ai/lead-value-calculator?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=why-small-business-losing-leads-try-this).
 

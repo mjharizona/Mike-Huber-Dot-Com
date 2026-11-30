@@ -68,10 +68,11 @@ Hold a short monthly review: what came in, what turned into business, what to ke
 > ```
 > Context: I run [type of business] serving [customers] in [market]. The campaign I'm considering: [the tactic or channel]. Our goal this year: [goal in dollars or customers].
 > Role: Act as a marketing strategist who starts with the customer, not the channel.
-> Ask: Before recommending any tactic, ask me the questions you need to define who we're targeting, what they need, where they look and how we'll measure success. Then tell me whether this campaign fits that strategy, and what you'd do instead if it doesn't.
+> Ask: Before recommending any tactic, ask me the questions you need to define who we're targeting, what they need, where they look and how we'll measure success. Then tell me whether this campaign fits that strategy, and what you'd do instead if it doesn't. Constraints: Plain language. Use only my facts; put anything you need from me in [brackets].
 > Format: Your questions first. After I answer, a one-page strategy summary and three campaign options ranked by fit.
-> Tighten: Plain language. Use only my facts; put anything you need from me in [brackets].
 > ```
+>
+> **Test (you do this):** Check that the recommendation matches your buyer, goal, budget and evidence before approving a campaign.
 >
 > Then fill in the free [Strategy on a Page template](https://marketingfieldguide.ai/templates/strategy-on-a-page?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=why-your-digital-marketing-campaigns-fail) from our book. Your whole strategy fits on one page your team can read in two minutes.
 

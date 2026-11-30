@@ -92,14 +92,14 @@ That's it. That's the lifestyle business I actually want. And it sounds a lot li
 >
 > Role: Act as a blunt business advisor who helps owners focus.
 >
-> Ask: Help me pick a number I can give my full attention to, and draft a stop list.
+> Ask: Help me pick a number I can give my full attention to, and draft a stop list. Constraints: Use only what I gave you. Don't tell me to add anything new. Mark guesses.
 >
 > Format: A table of what I'm carrying with keep, stop or later, a one-line reason for each and the number you recommend.
 >
-> Tighten: Use only what I gave you. Don't tell me to add anything new. Mark guesses.
->
 > Before you start, ask me any questions you need answered, and suggest ideas I may have missed.
 > ```
+>
+> **Test (you do this):** Check the recommendations against your goal, capacity and current commitments before choosing what to stop.
 >
 > Then use the [free QBR Scorecard](https://marketingfieldguide.ai/qbr?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=focus-business-doing-too-much-try-this).
 

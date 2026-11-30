@@ -25,7 +25,7 @@ In the book, the first 90 days are the Foundation stage. The goal isn't to do ev
 
 ## Why start with 90 days?
 
-**Because a transformation runs in stages, and the first one sets the habits.** In the second edition, Loren and I lay the work out in six stages over six quarters: Foundation, Deployment, Traction, Acceleration, Expansion and Ongoing. You review it every quarter.
+**Because a transformation runs in stages, and the first one sets the habits.** In the second edition, Loren and I lay the work out in six planning stages: Foundation, Deployment, Traction, Acceleration, Expansion and Ongoing. The six-quarter example is a planning aid. Review every quarter and move when the work is ready, rather than waiting for a calendar date.
 
 The first 90 days are Foundation. Here's how they break down.
 
@@ -71,7 +71,7 @@ Retake the AI fluency self-assessment and the organizational skills assessment t
 3. **Let the data decide.** Track what matters, and use the numbers to decide what to do next and what to stop.
 4. **Make room to experiment.** Hold a small share of your effort for new ideas. Expect some tests to fail. That's how you find the ones that work.
 5. **Stay connected with your audience.** Publish regularly where your buyers are, answer their questions and ask for reviews.
-6. **Climb the AI fluency ladder.** Aim to move up one level by your first quarterly review, and reach Level 4 by the fourth quarter.
+6. **Climb the AI fluency ladder.** Use a tested workflow and a successful handoff as evidence of progress. Review at your first quarterly meeting; your starting point and risk determine the pace.
 
 ## Your next three actions
 
