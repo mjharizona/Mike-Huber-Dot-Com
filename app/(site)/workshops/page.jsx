@@ -1,7 +1,7 @@
 export const metadata = {
   title: 'AI Marketing Transformation Workshops for Teams',
   description:
-    'Facilitated workshops built from the book Business Transformation Through AI-Powered Marketing. A three-day immersion, one-day tracks, a half-day AI workshop or a single module, led by Mike Huber.',
+    'Workshops led by Mike Huber, built from his book Business Transformation Through AI-Powered Marketing: a three-day immersion, one-day tracks or a half day.',
   alternates: { canonical: '/workshops' },
 }
 

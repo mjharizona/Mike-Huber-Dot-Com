@@ -3,7 +3,7 @@ import sessions from '@/public/assets/conference-session-proposals.json'
 export const metadata = {
   title: 'Speaker Media Kit: Bios, Photos and Session Descriptions',
   description:
-    'Everything an event organizer needs to promote and introduce Mike Huber: short and long bios, an introduction, headshots, four 45-minute AI marketing session descriptions and booking details.',
+    'Everything an event organizer needs to promote and introduce Mike Huber: bios, an introduction, headshots, four AI marketing sessions and booking details.',
   alternates: { canonical: '/speaking/media-kit' },
 }
 

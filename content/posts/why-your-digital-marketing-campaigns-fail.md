@@ -3,7 +3,7 @@ title: "Why Do Digital Marketing Campaigns Fail? (And How to Fix Yours)"
 date: "2024-01-22"
 updated: "2026-11-11"
 excerpt: "Most marketing campaigns don't fail because of bad creative. They fail because they start with a tactic instead of a strategy. Here are the five failure points and how to fix each one."
-description: "Most campaigns fail because they start with a tactic, not a strategy. Five failure points (no clear customer, wrong measures, no middle, quitting early, no feedback) and the fixes."
+description: "Most campaigns fail because they start with a tactic, not a strategy. Here are the five failure points and how to fix each one."
 author: "Mike Huber"
 tags: ["digital marketing", "strategy", "campaigns", "ROI", "measurement"]
 cta: "/work-with-me"

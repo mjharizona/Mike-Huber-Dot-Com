@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     template: '%s | Mike Huber',
   },
   description:
-    'AI-powered marketing and business transformation with Mike Huber. Conference speaking, team workshops and advisory grounded in customer insight and human judgment.',
+    'AI-powered marketing and business transformation with Mike Huber: conference speaking, team workshops and advisory grounded in customer insight.',
   openGraph: {
     type: 'website',
     url: 'https://mikehuber.com',

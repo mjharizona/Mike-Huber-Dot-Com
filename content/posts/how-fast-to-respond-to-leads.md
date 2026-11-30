@@ -2,7 +2,7 @@
 title: "How Fast Should a Small Business Respond to a Lead?"
 date: "2027-01-11"
 excerpt: "Aim to reply within one hour during business hours, and within 15 minutes if you can. Here are the speed-to-lead standards to set and how to hit them without new staff."
-description: "Aim to reply within one hour during business hours, and within 15 minutes if you can. Here are the speed-to-lead standards to set and how to hit them without new staff."
+description: "Reply to new leads within an hour during business hours, and within 15 minutes if you can. The speed-to-lead standards to set and how to hit them."
 author: "Mike Huber"
 tags: ["speed to lead", "lead nurture", "sales", "small business", "lead response time"]
 ---

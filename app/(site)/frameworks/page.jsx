@@ -1,7 +1,7 @@
 export const metadata = {
   title: 'AI Marketing Frameworks: AI Fluency Ladder, CRAFT and More',
   description:
-    'The frameworks behind Business Transformation Through AI-Powered Marketing: the AI fluency ladder, the CRAFT prompt, five AI ground rules, six stages over six quarters, ranked scoring and the five-part AI marketing system.',
+    'The frameworks behind Mike Huber’s field guide: the AI fluency ladder, the CRAFT prompt, five AI ground rules, six stages over six quarters and ranked scoring.',
   alternates: { canonical: '/frameworks' },
 }
 

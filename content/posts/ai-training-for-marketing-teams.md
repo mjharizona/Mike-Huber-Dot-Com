@@ -2,7 +2,7 @@
 title: "What Should AI Training for a Marketing Team Include?"
 date: "2027-01-25"
 excerpt: "Most AI training is a demo and a slide deck. Useful AI training for a marketing team starts with an assessment, works on real tasks and ends with saved prompts your team uses."
-description: "Most AI training is a demo and a slide deck. Useful AI training for a marketing team starts with an assessment, works on real tasks and ends with saved prompts your team uses."
+description: "Most AI training is a demo and a slide deck. Useful training starts with an assessment, works on real tasks and ends with saved prompts your team uses."
 author: "Mike Huber"
 tags: ["AI training", "workshops", "marketing teams", "AI fluency"]
 ---
