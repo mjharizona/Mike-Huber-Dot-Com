@@ -1,7 +1,7 @@
 ---
 title: "What Is an AI Marketing System? Stop Writing Prompts, Start Building One"
 date: "2027-03-01"
-excerpt: "Level 4 teams still paste in the persona and re-explain the brand voice. A system fixes that with five parts: a knowledge base, standing instructions, skills, workflows and a review loop."
+excerpt: "Teams lose time pasting in personas and re-explaining brand voice. A system fixes that with five parts: a knowledge base, standing instructions, skills, workflows and a review loop."
 description: "An AI marketing system turns one-off prompts into reusable skills and workflows with human approval. Learn the five parts and how to build the first one."
 author: "Mike Huber"
 tags: ["AI marketing system", "AI skills", "workflows", "knowledge base", "AI fluency"]
@@ -10,11 +10,11 @@ ctaLabel: "Explore the AI marketing system workshop"
 ---
 
 > **The short answer**
-> An AI marketing system has five parts: a knowledge base of what's true about your business, standing instructions for how AI should work, skills that each do one job, workflows that chain skills with a person approving at each checkpoint, and a review loop. Write it down once. Use it everywhere.
+> An AI marketing system has five parts: a knowledge base of what's true about your business, standing instructions for how AI should work, skills that each do one job, workflows that chain skills with a person approving at each checkpoint, and a review loop. Keep approved knowledge, ownership and tests in a shared location. Review and update them as the work changes.
 
 > **Three takeaways**
-> - **Prompts start from zero every time.** A system saves what AI needs to know so nobody pastes it in again.
-> - **Build in order.** Knowledge base, standing instructions, skills, workflows, then the review loop.
+> - **Shared context reduces repeated setup.** A maintained system keeps approved facts and instructions available to the team.
+> - **Start small and keep improving.** Build a source pack, instructions, one reusable skill and its workflow, with review from the first test.
 > - **Your first skill is the weekly task someone complains about.**
 
 <!-- toc -->
@@ -27,15 +27,15 @@ A system fixes that.
 
 ## What is an AI marketing system?
 
-**A set of saved, connected tools that make AI work the same way every time, with a person in charge.** You write down what AI needs to know about your business once. You turn your best prompts into small tools that do one job well. You connect those tools into workflows, with a person signing off at the points that matter. Then you measure it and improve it every quarter, the same way you manage everything else.
+**A shared way to use approved business knowledge, reusable instructions and tested workflows, with people accountable for the result.** Keep what AI needs to know current and traceable to sources. You turn your best prompts into small tools that do one job well. You connect those tools into workflows, with a person signing off at the points that matter. Then you measure it and improve it every quarter, the same way you manage everything else.
 
 The answers you wrote in your strategy, buyer and competitor work are the raw material. Your goals, customers, competitors, voice and numbers are already on paper. This is how you put them to work.
 
 ## Who is this for?
 
-**Teams at Level 4.** That means AI is already a written step in your workflows, and a person approves what it produces. If you're at Level 2 or 3, start with the AI prompts for your focus areas and come back when AI is part of how your team works every week.
+**Teams at any starting level that can choose one bounded task.** A beginner may start with a shared brief and one reviewed draft. An experienced team can add source tracking, tests, backups and handoff evidence. Self-rated fluency does not establish readiness for a particular task.
 
-AI agents come after the system works, not before.
+Agent pilots require task-specific data approval, limited permissions, passing tests, an owner, a backup and a fallback. Use synthetic data while learning; approve live access separately.
 
 ## What are the five parts?
 
@@ -45,7 +45,7 @@ AI agents come after the system works, not before.
 2. **Standing instructions.** How AI should work for your team.
 3. **Skills.** One job each, saved and reused.
 4. **Workflows.** Skills chained in order, with a named person approving at each checkpoint.
-5. **Review loop.** Log every skill, fix misses at the source and review everything each quarter.
+5. **Review loop.** Log runs and failures, fix misses at the source, retest changes and review ownership and performance.
 
 You build them in that order.
 
@@ -61,11 +61,11 @@ You build them in that order.
 - **Offers and channels:** your services, current offers and the channels you use.
 - **Rules:** your AI usage policy, covering what data AI may see and what people must approve.
 
-Leave customer names, contact details, payment information and personnel records out. Date every document and give it an owner. A knowledge base that's six months out of date will confidently tell customers about last year's prices.
+Leave customer names, contact details, payment information and personnel records out. Date every document and give it an owner, source of authority, review date and rule for resolving conflicting facts. A knowledge base that's six months out of date will confidently tell customers about last year's prices.
 
 ## What are standing instructions?
 
-**The rules your AI tool follows in every conversation.** Your knowledge base says what's true. Standing instructions say how to work. Keep them under a page. They cover five things:
+**Reusable guidance your team loads or configures for a workflow.** Check that it is active in the tool and context you use. Your knowledge base says what's true. Standing instructions say how to work. Keep them under a page. They cover five things:
 
 1. **Who we are.** One paragraph: the business, the customer, the goal.
 2. **How we sound.** Three or four rules, like "short sentences" and "no hype."
@@ -73,7 +73,7 @@ Leave customer names, contact details, payment information and personnel records
 4. **What stays private.** Which data AI may not see or repeat.
 5. **What comes back to a person.** Mark anything that will be published, sent to a customer or spent as money as "DRAFT FOR APPROVAL."
 
-Test your instructions on something you've written yourself. Where the draft misses, add a rule.
+Test your instructions on a known example. Where the draft misses, revise the source or instruction and retest. Prompts cannot enforce access controls: configure tool permissions and approval gates separately.
 
 ## What is an AI skill?
 
@@ -81,13 +81,21 @@ Test your instructions on something you've written yourself. Where the draft mis
 
 The idea is simple and it scales. Some teams break a single job into 20 or more small skills. No single skill is impressive. Together they're a system.
 
-Before you build one, write it on a card: a short name, when to use it and what it does. If you can't fill in the card, the skill isn't ready. Most AI tools now let you save skills under different names and plans. A shared document of tested prompts works too. Start there if your tool doesn't support skills yet.
+Before you build one, write it on a card: a short name, when to use it, approved inputs, expected output, tests, an owner, backup and fallback. If you can't fill in the card, the skill isn't ready. Most AI tools now let you save skills under different names and plans. A shared document of tested prompts works too. Start there if your tool doesn't support skills yet.
 
 **Your first skill should be the weekly task someone on your team complains about.** Build the system around work you already do.
 
 ## Where do people fit in?
 
 **At the checkpoints, and they stay there.** A workflow chains skills in order, and a named person approves at each step that matters. That's the same rule from the first chapter of the book: you think, AI drafts, you decide.
+
+## How is an agent different from a skill or automation?
+
+**A skill is a reusable task. Automation follows predefined steps. An agent chooses its next permitted action toward a goal.** A copilot helps a person who remains in charge of the steps. An agent needs limits on tools, data, time and spending, plus a stop rule, logs and human approval for consequential actions. Calling a saved prompt an agent does not supply those controls.
+
+The Chapter 25 capstone walks through a bounded marketing-report agent with synthetic data and an answer key. Build the source pack, allow only the required tools, test correct and failure cases, and rehearse a handoff to a backup. The lab does not establish that a live production agent is safe or reliable. The companion [agent lab](https://marketingfieldguide.ai/agent-lab) provides the build materials.
+
+**Keep the knowledge when someone leaves.** Save sources, versioned instructions, tests, approval records and the runbook where the team can access them. Have the backup run the task without the original builder before calling the handoff complete.
 
 ## Your next three actions
 

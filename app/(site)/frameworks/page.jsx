@@ -1,7 +1,7 @@
 export const metadata = {
   title: 'AI Marketing Frameworks: AI Fluency Ladder, CRAFT and More',
   description:
-    'The frameworks behind Business Transformation Through AI-Powered Marketing: the AI fluency ladder, the CRAFT prompt, five AI ground rules, six stages over six quarters, ranked scoring and the five-part AI marketing system.',
+    'The frameworks behind Business Transformation Through AI-Powered Marketing: the AI fluency ladder, CRAFT with a human Test, five AI ground rules, six planning stages, the transformation matrix, ranked scoring and the five-part AI marketing system.',
   alternates: { canonical: '/frameworks' },
 }
 
@@ -15,9 +15,9 @@ const ladder = [
 const craft = [
   ['C', 'Context', 'What the AI needs to know about your business, your buyer and the task.'],
   ['R', 'Role', 'Who you want it to act as, such as a senior SEO strategist or a project manager.'],
-  ['A', 'Ask', 'The specific job you want done.'],
+  ['A', 'Ask', 'The specific job, constraints, approved sources and limits on what AI may assume.'],
   ['F', 'Format', 'What the result should look like: a table, a short list, an email.'],
-  ['T', 'Tighten', 'The limits: what to avoid, what to leave blank, how realistic to be.'],
+  ['T', 'Test', 'Your human check of facts, sources, calculations, voice and permissions before approving the result.'],
 ]
 
 const groundRules = [
@@ -42,11 +42,11 @@ const journey = ['Awareness', 'Consideration', 'Decision', 'Retention', 'Advocac
 const aiSkills = ['Briefing', 'Evaluating', 'Iterating', 'Choosing', 'Protecting', 'Systematizing']
 
 const systemParts = [
-  ['01', 'Knowledge base', 'What’s true about your business, written once.'],
+  ['01', 'Knowledge base', 'Approved business facts with sources, an owner and a review date. Keep them current.'],
   ['02', 'Standing instructions', 'How AI should work for your team.'],
-  ['03', 'Skills', 'One job each, saved and reused.'],
+  ['03', 'Skills', 'One reusable task, with approved inputs, an output standard, tests, an owner and a backup.'],
   ['04', 'Workflows', 'Skills chained in order, with a named person approving at each checkpoint.'],
-  ['05', 'Review loop', 'Log every skill, fix misses at the source, review each quarter.'],
+  ['05', 'Review loop', 'Log runs, fix misses at the source, retest changes and review ownership and performance.'],
 ]
 
 export default function Page() {
@@ -81,7 +81,7 @@ export default function Page() {
               <p className="eyebrow">Framework 1</p>
               <h2>The AI fluency ladder.</h2>
             </div>
-            <p>Using AI is not the same as building it in. The ladder shows where your team is today and what the next step looks like. Level 4 is the goal. AI agents come after that, not before.</p>
+            <p>Using AI is not the same as building it in. The ladder shows where your team is today and what the next step looks like. Level 4 describes shared integration. A bounded agent pilot depends on task-specific evidence: approved data, limited permissions, passing tests, and a named owner, backup and fallback.</p>
           </div>
           <ol className="fluency-ladder">
             {ladder.map(([level, title, text]) => (
@@ -103,9 +103,9 @@ export default function Page() {
           <div className="section-head">
             <div>
               <p className="eyebrow">Framework 2</p>
-              <h2>The CRAFT prompt.</h2>
+              <h2>The CRAFT framework.</h2>
             </div>
-            <p>A five-part way to brief AI so the first draft is useful. End every prompt with one more line: “Before you start, ask me any questions you need answered, and suggest ideas I may have missed.”</p>
+            <p>Context, Role, Ask and Format shape the request. Put constraints under Ask. Test is the human review after AI responds: check the work and decide whether to approve, revise or reject it. You can also ask AI to clarify missing information before drafting.</p>
           </div>
           <div className="service-grid">
             {craft.map(([letter, name, text]) => (
@@ -124,7 +124,7 @@ export default function Page() {
           <div>
             <p className="eyebrow">Framework 3</p>
             <h2>Five AI ground rules.</h2>
-            <p className="lead">Agree on these before you start. They keep the speed of AI without the risk.</p>
+            <p className="lead">Agree on these before you start. They make responsibility and review clear. Tool permissions, access controls and testing still matter.</p>
           </div>
           <ul className="outcomes">
             {groundRules.map(([rule, text], i) => (
@@ -141,12 +141,12 @@ export default function Page() {
         <div className="wrap">
           <p className="eyebrow light">Framework 4</p>
           <h2>
-            Six stages over six quarters.
+            Six planning stages.
             <br />
             Reviewed every quarter.
           </h2>
           <p className="lead" style={{ maxWidth: 680 }}>
-            A transformation happens where people, process and platforms meet. Pull on one without the others and nothing moves. The work runs in six stages.
+            A transformation happens where people, process and platforms meet. Pull on one without the others and nothing moves. The work runs in six stages. Q1-Q6 below illustrate a planning sequence, not mandatory waiting periods. Move forward when the evidence, people and controls are ready.
           </p>
           <div className="service-grid">
             {stages.map(([q, name]) => (
@@ -195,7 +195,7 @@ export default function Page() {
               By now you have more ideas than time. Score each tactic from 1 to 5 on six criteria: revenue growth, strategic value, customer value, cost, risk and effort. For cost, risk and effort, a 5 means the lowest, so a high score is always good.
             </p>
             <p>
-              Weight the criteria, multiply, add, and divide by 5 to get a score out of 100. The math starts the conversation. The team makes the call. The top five become your action plan.
+              Make the weights total 100%, multiply each 1-5 rating by its percentage weight, add, and divide by 5 to get a score out of 100. The math starts the conversation. The team makes the call. The top five become your action plan.
             </p>
           </div>
         </div>
@@ -209,7 +209,7 @@ export default function Page() {
           </div>
           <div>
             <p className="lead">
-              A transformation asks more of your people than of your tools. Rate each person and the whole team, then compare the two. The gap is the story.
+              A transformation asks more of your people than of your tools. Use self-ratings to start a discussion, then compare them with work samples and a practical demonstration. These are planning aids, not validated diagnoses.
             </p>
             <ul className="outcomes">
               {aiSkills.map((skill, i) => (
@@ -235,7 +235,7 @@ export default function Page() {
             Start building a system.
           </h2>
           <p className="lead" style={{ maxWidth: 680 }}>
-            At Level 4, teams still repeat themselves: they paste the persona again and explain the brand voice again. A five-part AI marketing system fixes that. Build the parts in this order.
+            Start with one documented workflow at your current level. Keep approved context, instructions and tests in a shared location so the knowledge stays when someone leaves. Build the five parts together and maintain them as the work changes.
           </p>
           <div className="service-grid">
             {systemParts.map(([n, name, text]) => (
@@ -251,6 +251,20 @@ export default function Page() {
               Read: What is an AI marketing system?<span className="arrow" aria-hidden="true">↗</span>
             </a>
           </p>
+        </div>
+      </section>
+
+      <section className="section soft" id="transformation-matrix">
+        <div className="wrap two-col">
+          <div><p className="eyebrow">Put the frameworks to work</p><h2>The Field Guide Transformation Matrix.</h2></div>
+          <div>
+            <p className="lead">Put the five customer-journey stages down the side and Create, Optimize, Distribute, Promote and Analyze across the top. Keep your goals and strategy above the grid. Record the tactics you actually use and the evidence behind their status.</p>
+            <p>Green means working, yellow struggling, red confirmed missing, and grey not relevant. Leave unverified items unrated. The matrix score is a planning measure; record completion separately and compare snapshots only with the same scope and scoring.</p>
+            <h3>Pro tip: Bring the matrix into the meeting.</h3>
+            <p>Allow 30-45 minutes. Draw the grid on a wall and give everyone five quiet minutes to place colored sticky notes, one tactic per note. Use white notes for ideas and questions. Ask: What evidence says this works? What did we assume was being done? Which gap matters most to our goal? Treat surprises as process gaps to solve together.</p>
+            <p>Photograph the wall and enter agreed tactics, status and evidence in the online matrix. Keep ideas separate from confirmed work. Rank priorities, choose one to three next actions, and record an owner, due date and success measure for each. Assign someone to verify unknowns and review the action list at your next meeting.</p>
+            <a className="text-link" href="https://marketingfieldguide.ai/transformation-matrix">Open the companion matrix<span className="arrow" aria-hidden="true">↗</span></a>
+          </div>
         </div>
       </section>
 

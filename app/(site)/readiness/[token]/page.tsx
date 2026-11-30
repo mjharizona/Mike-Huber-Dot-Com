@@ -46,7 +46,7 @@ export default async function ReadinessPage({ params }: { params: Promise<{ toke
             About 15 minutes. You&rsquo;ll rate your own skills, your AI skills and {a.org} as a whole, then get your scores and a PDF to keep.
           </p>
           <ul className="grid sm:grid-cols-3 gap-4 mt-8 text-sm">
-            <li className="rounded-2xl bg-white/5 border border-white/10 p-4"><b className="text-white block">Confidential</b><span className="text-navy-200">No name or email. {a.org} sees only combined results.</span></li>
+            <li className="rounded-2xl bg-white/5 border border-white/10 p-4"><b className="text-white block">Confidential</b><span className="text-navy-200">No name or email requested. Reports combine responses, but a sole leader or small group may be recognizable. Avoid identifying details.</span></li>
             <li className="rounded-2xl bg-white/5 border border-white/10 p-4"><b className="text-white block">Honest beats high</b><span className="text-navy-200">There are no right answers. Low scores tell us where to help.</span></li>
             <li className="rounded-2xl bg-white/5 border border-white/10 p-4"><b className="text-white block">From the book</b><span className="text-navy-200">Questions from <em>Business Transformation</em>, Chapters 1 and 3, plus a few new ones.</span></li>
           </ul>

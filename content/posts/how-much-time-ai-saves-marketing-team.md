@@ -25,6 +25,9 @@ Six months vs. six weeks. That's the headline, and it's real. But speed isn't th
 
 **It started small: one document, then a website, then a whole business.** On Friday, September 25, 2026, I got an email. The team that produces Boehringer Ingelheim's on-demand continuing-education courses wanted to publish a video of a talk I gave in Las Vegas, *Veterinarians and Video*. To push it live, they needed my current CV.
 
+![Veterinarians and Video course cover featuring Mike Huber's session on creating video content to attract new veterinary clients.](/images/blog/veterinarians-and-video-course.png)
+*The Veterinarians & Video course that prompted the request for my updated CV.*
+
 I hadn't updated it in a couple of years. So I gave Claude my old résumé, told it what I'd done since, and had a CV I was proud to send in less than an hour.
 
 Then the CV didn't match my website. So I rebuilt mikehuber.com, in under two hours.
@@ -80,7 +83,7 @@ What didn't change: people own the work. Every piece still waits for a person to
 
 **1. Think first, on paper.** Our loop is simple: you think, AI drafts, you decide. Write down your goal, your customer and the facts only you know before you open the AI. If you need a place to start, [fit your whole marketing strategy on one page](https://marketingfieldguide.ai/blog/one-page-marketing-plan-small-business?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=how-much-time-ai-saves-marketing-team). That page is the best context you'll ever give an AI tool.
 
-**2. Write every prompt with CRAFT, then save it.** Context, Role, Ask, Format, Tighten. Give it your business and your facts, tell it who to be, give it one job, say what you want back and set the rules. Then save the prompt where your team can find it. A prompt you save and share is a process. A prompt you retype is a habit.
+**2. Write every prompt with CRAFT, then save it.** Context, Role, Ask, Format, Test. Give it your business and your facts, tell it who to be, give it one job, say what you want back and set the rules. Then save the prompt where your team can find it. A prompt you save and share is a process. A prompt you retype is a habit.
 
 **3. Use AI to check, not just to draft.** Most people stop at first drafts. Ask it to find errors in work you've already published: broken math, wrong references, terms used two different ways. That's where it caught what five people missed on our book.
 
@@ -96,14 +99,14 @@ What didn't change: people own the work. Every piece still waits for a person to
 >
 > Role: Act as a careful copy editor and fact checker.
 >
-> Ask: Find errors: broken math, wrong references, outdated facts, typos and terms used two different ways.
+> Ask: Find errors: broken math, wrong references, outdated facts, typos and terms used two different ways. Constraints: Don't rewrite the piece. Don't invent facts; if you can't check something, say so.
 >
 > Format: A table: where it is, what's wrong, the suggested fix and how sure you are (high, medium, low).
 >
-> Tighten: Don't rewrite the piece. Don't invent facts; if you can't check something, say so.
->
 > Before you start, ask me any questions you need answered, and suggest ideas I may have missed.
 > ```
+>
+> **Test (you do this):** Verify each flagged issue against the original source. Time your own review and rework before claiming savings.
 >
 > Then use the [free AI Tip Prompt Library](https://marketingfieldguide.ai/prompt-library?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=how-much-time-ai-saves-marketing-team-try-this).
 

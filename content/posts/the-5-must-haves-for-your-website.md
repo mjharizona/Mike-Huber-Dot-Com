@@ -66,10 +66,13 @@ Start with the questions your customers ask you on the phone. Then check Google 
 > ```
 > Context: I run [type of business] in [city]. My website pages are: [list your page titles].
 > Role: Act as a buyer who is about to hire a business like mine.
-> Ask: List the 15 questions you would want answered before you call. Then mark which ones my pages already answer and which they don't.
+> Ask: List the 15 questions you would want answered before you call. Then mark which ones my pages already answer and which they don't. Constraints: Use plain language. Don't invent anything about my business; put anything you need from me in [brackets]. Constraints: Use plain language. Don't invent anything about my business; put anything you need from me in [brackets].
 > Format: A table with three columns: question, answered (yes/no), the page that should answer it.
-> Tighten: Use plain language. Don't invent anything about my business; put anything you need from me in [brackets].
 > ```
+>
+> **Test (you do this):** Check each suggested question against customer conversations and your actual pages before deciding what to add.
+>
+> **Test (you do this):** Check each suggested question against customer conversations and your actual pages before deciding what to add.
 
 ## 5. Is it fast on a phone?
 

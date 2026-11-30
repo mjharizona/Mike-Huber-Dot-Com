@@ -340,6 +340,6 @@ async function makePdf(a: Answers, org: string) {
   text('What to do with this', M, 12, NAVY, true)
   text('Pick one gap and practice it on real work this week. The chapter numbers point to the part of Business Transformation Through AI-Powered Marketing that covers it. Take the assessment again in 90 days: the change in your scores is the clearest sign of progress.', M, 9.5)
   y += 6
-  text('Your individual answers are confidential. Your organization sees only combined results.', M, 8.5)
+  text('Reports combine responses; a sole leader or a small group may be recognizable. These are self-ratings, not a validated diagnosis.', M, 8.5)
   doc.save('Team Readiness - My Results.pdf')
 }

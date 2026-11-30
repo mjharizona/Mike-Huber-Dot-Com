@@ -51,7 +51,7 @@ Honest beats high. Low scores tell us where to help.
 **Mostly practice, on real work: placing the team on the AI fluency ladder, writing prompts, reviewing AI output and agreeing on ground rules.** Here's how I structure it:
 
 - **Place the team on the AI fluency ladder.** Level 1, not started. Level 2, experimenting. Level 3, using AI regularly. Level 4, integrated into your workflows. Most teams start at Level 2 or 3.
-- **Practice CRAFT on real assignments.** Context, Role, Ask, Format, Tighten. Each person brings a task they do every month and writes a prompt for it, in the room.
+- **Practice CRAFT on real assignments.** Context, Role, Ask, Format, Test. Put constraints under Ask. Each person brings a monthly task, writes the request and performs the human Test on the result, in the room.
 - **Practice the review.** This is the skill most training skips. Knowing what good looks like, catching what's wrong, fixing the voice. AI drafts. People decide.
 - **Agree on the ground rules.** Who approves what goes public. What data never goes in a prompt. What tools are approved.
 
@@ -97,14 +97,14 @@ Then pick one recurring task, do it with AI and compare the result and the time 
 >
 > Role: Act as a marketing trainer who builds hands-on AI workshops.
 >
-> Ask: Plan a two-hour practice session where each person writes and reviews a CRAFT prompt for one of their own monthly tasks.
+> Ask: Plan a two-hour practice session where each person writes and reviews a CRAFT prompt for one of their own monthly tasks. Constraints: Use CRAFT as Context, Role, Ask, Format and Test. Put constraints under Ask and make Test the person’s review of the result. Spend most of the time on practice, not slides. Put the most time where our scores are lowest. Don't invent results.
 >
 > Format: An agenda with times, the exercise for each part and what each person leaves with.
 >
-> Tighten: Spend most of the time on practice, not slides. Put the most time where our scores are lowest. Don't invent results.
->
 > Before you start, ask me any questions you need answered, and suggest ideas I may have missed.
 > ```
+>
+> **Test (you do this):** Check that each person practices on real work and demonstrates how they will verify and approve the result.
 >
 > Then use the [free skills assessment](https://marketingfieldguide.ai/skills-assessment?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=ai-training-for-marketing-teams-try-this).
 

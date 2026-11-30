@@ -7,7 +7,7 @@ export const metadata = {
 
 const features = [
   ['Needs analysis first', 'Every engagement starts with a needs analysis and skills assessment. For AI workshops, your team also takes a private Team Readiness Assessment, so the session starts where your people actually are.'],
-  ['Skills assessments', 'Results are built directly into the training curriculum, so skill gaps are targeted and addressed for maximum impact.'],
+  ['Skills assessments', 'Self-ratings start the conversation. Work samples, practical demonstrations and successful handoffs help identify what to practice; the assessment is not a validated diagnosis.'],
   ['Enterprise focus', 'Training designed for large, complex organizations that need coordinated digital marketing transformation across teams and departments.'],
   ['CEU accredited', 'Many of Mike’s training classes have been accredited for continuing education units, adding professional development value.'],
   ['Workbooks and tools', 'Participants leave with customized workbooks, practical tools and specific action items to reinforce learning immediately.'],
@@ -17,6 +17,9 @@ const features = [
 const topics = [
   'AI-Powered Marketing for Small Teams',
   'The AI Fluency Ladder: Getting Your Team Using AI',
+  'CRAFT: Context, Role, Ask, Format and Human Test',
+  'Building, Testing and Handing Off a Bounded Marketing Agent',
+  'The Transformation Matrix: From Team Discussion to an Action Plan',
   'AI Usage Policy & Guardrails',
   'Leading People Through Change (with Loren Ankarlo)',
   'Lead Response, Scoring & Nurture',
@@ -104,6 +107,25 @@ export default function Page() {
             </p>
             <p>
               He adapts his half-day workshop to fit class schedules while keeping the sessions entirely interactive. The lectures give MBA students real-world digital marketing scenarios that bridge theory and practice.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="section white">
+        <div className="wrap two-col">
+          <img
+            src="/images/training/veterinary-video-course-recording.png"
+            alt="Mike Huber getting ready to record digital marketing training session."
+            width="541"
+            height="405"
+            style={{ width: '100%', height: 'auto', borderRadius: '12px' }}
+          />
+          <div>
+            <p className="eyebrow">Training in practice</p>
+            <h2>Video marketing, taught in context.</h2>
+            <p className="lead">
+              Mike created a continuing-education course for veterinarians on using video to attract new clients. This recording session shows the team behind that practical, profession-specific training.
             </p>
           </div>
         </div>

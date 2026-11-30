@@ -1,8 +1,8 @@
 ---
 title: "How Do I Know Which Marketing Is Actually Working?"
 date: "2027-02-15"
-excerpt: "Every ad platform claims the same sale. Your CRM is the source of truth. Here's how to measure what matters, close the gap you can't see and decide what to do next."
-description: "Add up what Google, Meta and email each claim and you'll count more sales than you made. Use your CRM, one open question and a few KPIs to see what's working."
+excerpt: "Platform attribution can overlap. Reconcile reports with your CRM and sales records. Here's how to measure what matters, close the gap you can't see and decide what to do next."
+description: "Reconcile conversion definitions, cohorts and attribution windows with CRM and sales records. Add customer-reported sources and decision-focused KPIs."
 author: "Mike Huber"
 tags: ["measurement", "analytics", "CRM", "attribution", "KPIs"]
 cta: "/workshops"
@@ -14,7 +14,7 @@ ctaLabel: "Explore the measurement and KPI workshop"
 
 > **Three takeaways**
 > - **Platforms grade their own homework.** Add up what each one claims and you'll often get more conversions than you actually made.
-> - **Your CRM is the source of truth.** Save where each lead first came from, and don't let later visits overwrite it.
+> - **Reconcile with your own records.** Preserve original source, later touchpoints and customer-reported source separately; check CRM sales against finance records.
 > - **If a number won't change a decision, don't report it.** Pick one or two measures per discipline you're working on.
 
 <!-- toc -->
@@ -25,11 +25,11 @@ What's missing is a clear set of goals, a few measures that match them and a reg
 
 ## Why do my ad platforms add up to more sales than I made?
 
-**Because every platform grades its own homework.** Google Ads, Meta and your email tool each count a sale when their own ad or message touched the buyer. If one customer clicked a Google ad, saw a Facebook ad and opened your email, all three may report the same sale.
+**Platform reports can credit overlapping journeys, but different totals alone do not prove double counting.** First align the conversion event, reporting period, cohort, attribution model and click-through or view-through window. Reconcile identifiable orders or leads against CRM and sales records where permitted. If aggregate reports cannot identify overlap, record it as unknown rather than inventing a deduction.
 
 Meta can also count people who saw an ad but never clicked it, so check which window your reports use.
 
-That doesn't make platform numbers useless. They're good for comparing ads inside one platform. They're poor for deciding how to split your budget between platforms. For that, use your own records.
+That doesn't make platform numbers useless. They're good for comparing ads inside one platform. Budget decisions need reconciled business outcomes and, where practical, controlled tests. Attribution assigns credit; it does not establish what caused an extra sale.
 
 ## What should I measure in my CRM?
 

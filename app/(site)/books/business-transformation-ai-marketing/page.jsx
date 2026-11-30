@@ -1,7 +1,7 @@
 export const metadata = {
   title: 'Business Transformation Through AI-Powered Marketing (2nd Edition)',
   description:
-    'The field guide for small businesses and marketing teams, by Mike Huber with Loren Ankarlo. 25 chapters on strategy, the customer journey, search, content, CRM, measurement, leading people and building an AI marketing system.',
+    'The field guide for small businesses and marketing teams, by Mike Huber with Loren Ankarlo. 25 chapters plus an agent practicum on strategy, marketing, organizational change and a companywide AI system.',
   alternates: { canonical: '/books/business-transformation-ai-marketing' },
 }
 
@@ -16,7 +16,7 @@ const parts = [
 ]
 
 const forWho = [
-  'Small business owners and leaders who already use AI and want to build it into how they work',
+  'Business owners and leaders bringing scattered AI use into a shared company system',
   'In-house marketing teams that need one plan everyone can follow',
   'Small agencies that want a shared process to use with clients',
   'Anyone who is tired of AI advice that skips strategy, people and process',
@@ -24,11 +24,11 @@ const forWho = [
 
 const inside = [
   'You read a section, fill in the boxes with your own answers, then hand those answers to AI to draft the plan.',
-  'AI TIPs: ready-to-use prompts built on the CRAFT framework, at the point in each chapter where they help most.',
+  'AI TIPs built on CRAFT: Context, Role, Ask, Format and Test. Constraints belong under Ask; people perform the Test before approving output.',
   'The AI fluency ladder, so you can place your team honestly and climb one rung at a time.',
-  'A real small business followed in real time, so the examples come from real work and not from a made-up company.',
+  'A real small-business case alongside clearly labeled examples and a synthetic agent lab. Verify evidence and assumptions before applying any result to your business.',
   'A free companion workbook of templates for the exercises, with the caveat on every tab that a template is a structure, not a strategy.',
-  'A first-90-days plan and a one-page blueprint of the whole book.',
+  'A first-90-days plan, a one-page blueprint and a 10-page Chapter 25 agent capstone and Appendix B support worksheets with synthetic data, tests, approval gates, a runbook and handoff.',
 ]
 
 export default function Page() {
@@ -53,7 +53,7 @@ export default function Page() {
               Invite Mike to speak about it<span className="arrow" aria-hidden="true">↗</span>
             </a>
           </div>
-          <p className="small muted" style={{ marginTop: 16 }}>The new edition is in preparation.</p>
+          <p className="small muted" style={{ marginTop: 16 }}>The new edition is in preparation for paperback and interactive PDF. The interactive edition includes fillable forms and calculations supported in Adobe Acrobat Reader.</p>
         </div>
       </section>
 
@@ -69,10 +69,10 @@ export default function Page() {
           </div>
           <div>
             <p className="lead">
-              Transformation happens where people, process and platforms meet. The book follows the order a real transformation takes, and it ends with a plan your team can run: six stages over six quarters, reviewed every quarter.
+              Transformation happens where people, process and platforms meet. The book follows the order a real transformation takes, and it ends with a plan your team can run: six planning stages, reviewed every quarter. The six-quarter illustration is a guide; readiness and evidence determine the pace.
             </p>
             <p>
-              The goal is Level 4 on the AI fluency ladder: AI is a written step in your workflows, and a person approves what it produces.
+              Level 4 describes integration: shared workflows, saved instructions and human approval. The aim is capability that stays with the company, with an owner, backup, approved sources, tests and a fallback for each important workflow.
             </p>
             <a className="text-link" href="/frameworks">
               See the frameworks<span className="arrow" aria-hidden="true">↗</span>

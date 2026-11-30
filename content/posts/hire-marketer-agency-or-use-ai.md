@@ -113,14 +113,14 @@ If one of the gaps on your list is your customer records, here's [how to choose 
 >
 > Role: Act as a fractional marketing director.
 >
-> Ask: For each deliverable, recommend train, hire, automate with AI or outsource, and who reviews it.
+> Ask: For each deliverable, recommend train, hire, automate with AI or outsource, and who reviews it. Constraints: Keep strategy in-house. Give risky work to a skilled person. Don't invent salaries or prices; mark anything I should look up.
 >
 > Format: A table: deliverable, recommended option, why, reviewer, and a flag for anything with legal, data or reputation risk.
 >
-> Tighten: Keep strategy in-house. Give risky work to a skilled person. Don't invent salaries or prices; mark anything I should look up.
->
 > Before you start, ask me any questions you need answered, and suggest ideas I may have missed.
 > ```
+>
+> **Test (you do this):** Verify the capability, data permissions, total cost and named reviewer for each recommendation before assigning the work.
 >
 > Then use the [free Blueprint checklist](https://marketingfieldguide.ai/blueprint?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=hire-marketer-agency-or-use-ai-try-this).
 

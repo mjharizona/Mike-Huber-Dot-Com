@@ -38,7 +38,7 @@ Then Dan called. He owns [Wild West Custom Pools](https://www.wildwestcustompool
 
 Then I thought about the book Loren Ankarlo and I published in 2023. It barely touched on AI. What if I updated it? That was the job. Realistically, I'd just update the book.
 
-But it was so easy to build the rest. The interactive PDF, rebuilt from the book's files. A website for the book. Online tools, because a PDF can't calculate and a website can. A field guide for every skill. A facilitator's guide for whoever teaches each one. Training slides with the script already in the notes.
+But it was so easy to build the rest. The interactive PDF, rebuilt from the book's files. A website for the book. Online tools alongside an interactive PDF with calculations supported in Adobe Acrobat Reader. A field guide for every skill. A facilitator's guide for whoever teaches each one. Training slides with the script already in the notes.
 
 Ten yeses. Every one of them good work. Every one made sense standing on the step below it. And at the top of the stairs, I had one more idea: with all this material, we could do some consulting.
 
@@ -99,14 +99,14 @@ And here's what nobody shows you in the AI demo. Building got cheap. Everything 
 >
 > Role: Act as a blunt business advisor.
 >
-> Ask: Give me the three strongest reasons not to build it, and what I'd have to stop doing to make room.
+> Ask: Give me the three strongest reasons not to build it, and what I'd have to stop doing to make room. Constraints: Don't encourage me by default. Use only what I gave you.
 >
 > Format: Three numbered reasons, then a short list of what to stop, then the four filter questions with my answers marked as known or unknown.
 >
-> Tighten: Don't encourage me by default. Use only what I gave you.
->
 > Before you start, ask me any questions you need answered, and suggest ideas I may have missed.
 > ```
+>
+> **Test (you do this):** Check the recommendation against your goal, full maintenance cost and definition of done before committing.
 >
 > Then use the [free ranked scoring tool](https://marketingfieldguide.ai/ranked-scoring?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=decide-which-ai-projects-to-do-try-this).
 
