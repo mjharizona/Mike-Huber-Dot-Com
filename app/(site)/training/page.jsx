@@ -50,7 +50,8 @@ export default function Page() {
   return (
     <>
       <section className="inner-hero">
-        <div className="wrap">
+        <div className="wrap hero-grid">
+          <div>
           <p className="eyebrow">Training</p>
           <h1>
             Customized training
@@ -68,6 +69,22 @@ export default function Page() {
               See the team workshops<span className="arrow" aria-hidden="true">↗</span>
             </a>
           </div>
+          </div>
+          <figure style={{ margin: 0 }}>
+            <img
+              className="stage-image"
+              src="/assets/training-film-crew-vmx.jpg"
+              alt="Film crew recording a training class at the VMX Conference"
+              width="538"
+              height="343"
+              style={{ aspectRatio: '538 / 343', objectPosition: 'center' }}
+              fetchPriority="high"
+              decoding="async"
+            />
+            <figcaption className="image-label">
+              <span>Film crew for training class recording at VMX Conference</span>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
