@@ -121,14 +121,14 @@ Once a new site is live, the next win is usually in search. Here's how to find [
 >
 > Role: Act as a positioning strategist.
 >
-> Ask: Sort the complaints into themes, then suggest positions that answer the biggest fears and that no competitor could also claim.
+> Ask: Sort the complaints into themes, then suggest positions that answer the biggest fears and that no competitor could also claim. Constraints: Use only the reviews I pasted. Don't invent facts about my business; I'll check every theme against the reviews themselves.
 >
 > Format: A table of themes with how often each appears and a sample quote, then five positioning lines with why each is ownable.
 >
-> Tighten: Use only the reviews I pasted. Don't invent facts about my business; I'll check every theme against the reviews themselves.
->
 > Before you start, ask me any questions you need answered, and suggest ideas I may have missed.
 > ```
+>
+> **Test (you do this):** Trace every theme to a supplied review and verify any claim about competitors before approving a position.
 >
 > Then use the [free SWOT tool](https://marketingfieldguide.ai/swot?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=use-ai-to-reposition-small-business-try-this).
 

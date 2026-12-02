@@ -73,14 +73,14 @@ It also shows up in what they say. "AI content is garbage" is often pride in cra
 >
 > Role: Act as a change-management advisor who writes plainly.
 >
-> Ask: Draft a short announcement and an FAQ that answers the ten toughest questions, including "Will AI replace my job?"
+> Ask: Draft a short announcement and an FAQ that answers the ten toughest questions, including "Will AI replace my job?" Constraints: Don't guess and don't promise anything I haven't said. Where we haven't decided, say so and give the date we will. Flag anything HR should review.
 >
 > Format: The announcement (under 250 words), then ten questions with two- or three-sentence answers.
 >
-> Tighten: Don't guess and don't promise anything I haven't said. Where we haven't decided, say so and give the date we will. Flag anything HR should review.
->
 > Before you start, ask me any questions you need answered, and suggest ideas I may have missed.
 > ```
+>
+> **Test (you do this):** Verify every promise and decision against approved leadership statements. Have HR review the announcement and FAQ before sharing.
 >
 > Then use the [free readiness assessment](https://marketingfieldguide.ai/readiness?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=talk-to-team-about-ai-job-fears-try-this).
 

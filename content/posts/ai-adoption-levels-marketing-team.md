@@ -33,9 +33,9 @@ Three in four use it. About one in seven have built it in. Let's talk about the 
 - **Level 4: Integrated.** AI is a written step in your workflows, the prompts are saved and shared, and a person approves what it produces.
 
 ![The AI fluency ladder: Level 1 not started, Level 2 experimenting, Level 3 using regularly, Level 4 integrated.](/images/blog/ai-adoption-levels-marketing-team-1.png)
-*Level 4 is the goal. AI agents come after that, not before.*
+*Level 4 describes shared integration. Agent readiness depends on the specific task: approved data, limited permissions, passing tests, and a named owner, backup and fallback.*
 
-Level 4 is the goal. AI agents come after that, not before.
+Level 4 describes shared integration. Agent readiness depends on the specific task: approved data, limited permissions, passing tests, and a named owner, backup and fallback.
 
 If your team uses AI but hasn't built it in, you're at Level 2 or 3. That's where most teams start, and there's nothing wrong with it. The trouble is staying there.
 
@@ -71,7 +71,7 @@ Getting from Level 3 to Level 4 isn't a better tool. It's process, people and a 
 
 **1. Place your team where it is today.** Not where you wish you were. A team of strong individuals can still be at Level 2 if no workflow is written down. The ladder measures how AI is built into your team's work, not how talented anyone is.
 
-**2. Rate skills with proof.** We use six AI skills: briefing, evaluating, iterating, delegating, protecting and systematizing. Rate yourself 1 to 5 on each. Here's the rule that keeps it honest: you only get a 4 if you can point to a real task where you did it on your own in the last month. Write that task down. The free [skills assessment](https://marketingfieldguide.ai/skills-assessment?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=ai-adoption-levels-marketing-team) gives you your average and level, and sends your lowest scores to a skills-gap plan.
+**2. Rate skills with proof.** We use six AI skills: briefing, evaluating, iterating, choosing, protecting and systematizing. Rate yourself 1 to 5 on each. Here's the rule that keeps it honest: you only get a 4 if you can point to a real task where you did it on your own in the last month. Write that task down. The free [skills assessment](https://marketingfieldguide.ai/skills-assessment?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=ai-adoption-levels-marketing-team) gives you your average and level, and sends your lowest scores to a skills-gap plan.
 
 **3. Write one workflow down.** Pick a task someone does every week and complains about. Write the steps: what AI drafts, who checks it, who approves it. Save the prompt where the team can find it. That one written workflow is your first real step toward Level 4.
 
@@ -87,14 +87,14 @@ Getting from Level 3 to Level 4 isn't a better tool. It's process, people and a 
 >
 > Role: Act as an operations coach who helps small marketing teams build AI into their work.
 >
-> Ask: Turn this task into a written workflow: what AI drafts, who checks it, who approves it and where the prompt is saved.
+> Ask: Turn this task into a written workflow: what AI drafts, who checks it, who approves it and where the prompt is saved. Constraints: Use CRAFT as Context, Role, Ask, Format and Test, with constraints under Ask and a separate human Test checklist. Use only the steps and tools I gave you. Mark anything you're guessing. Keep it to one page.
 >
 > Format: A numbered list of steps, each with an owner (role), plus the saved CRAFT prompt for the AI step.
 >
-> Tighten: Use only the steps and tools I gave you. Mark anything you're guessing. Keep it to one page.
->
 > Before you start, ask me any questions you need answered, and suggest ideas I may have missed.
 > ```
+>
+> **Test (you do this):** Have the owner and a backup run the workflow on a sample task. Verify the output, permissions and approval steps before using it on live work.
 >
 > Then use the [free skills assessment](https://marketingfieldguide.ai/skills-assessment?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=ai-adoption-levels-marketing-team-try-this).
 
@@ -106,7 +106,7 @@ Make it small to get through it: one task, one tool, 30 days. Small wins give pe
 
 ## How do you measure AI progress over time?
 
-**Rate your team now, and again at your fourth-quarter review.** The change in scores is one of the clearest measures of whether your transformation is working.
+**Rate your team now, and again at your fourth-quarter review.** Use the scores to start a discussion, then check completed work, output quality, net time recovered and whether a backup can repeat the workflow. The self-ratings are not a validated diagnosis.
 
 And if you're wondering whether the training time is worth it, put a number on what you're building. Here's [how to work out what one page on your website is worth](https://marketingfieldguide.ai/blog/calculate-website-page-value?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=ai-adoption-levels-marketing-team). The same thinking applies to an hour saved.
 
@@ -126,7 +126,7 @@ Plan on two to four hours a month of protected learning time, plus an hour or tw
 
 ### When should a team start using AI agents?
 
-After Level 4. Build written, approved workflows first. Agents come after that, not before.
+Start with a bounded task when its data, permissions, tests, owner, backup and fallback are ready. Use synthetic data while learning. A team-wide level or a quarter on the calendar does not approve an agent for live work.
 
 ## Your next three actions
 

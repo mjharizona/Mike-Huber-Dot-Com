@@ -88,14 +88,14 @@ Fast beats perfect every time. A short, real reply in 20 minutes beats a polishe
 >
 > Role: Act as a customer experience writer for a small business.
 >
-> Ask: Draft three versions of our automatic reply that say what happens next and when.
+> Ask: Draft three versions of our automatic reply that say what happens next and when. Constraints: Use the person's name. Don't promise prices or dates. Make it sound like a person, not a ticket system.
 >
 > Format: Three short versions (under 60 words each): one for business hours, one for after hours, one for weekends.
 >
-> Tighten: Use the person's name. Don't promise prices or dates. Make it sound like a person, not a ticket system.
->
 > Before you start, ask me any questions you need answered, and suggest ideas I may have missed.
 > ```
+>
+> **Test (you do this):** Confirm the reply promises only response times your team can meet. Test the message and routing before turning it on.
 >
 > Then use the [free lead score calculator](https://marketingfieldguide.ai/lead-score?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=how-fast-to-respond-to-leads-try-this).
 
