@@ -1,6 +1,6 @@
 ---
 title: "What Is Hub and Spoke Content Marketing, and How Does It Build an Audience You Own?"
-date: "2027-03-08"
+date: "2027-01-18"
 excerpt: "Hub and spoke turns one great piece of content into a list of people you can reach anytime. What I told Todd Hartley about it years ago, and what AI has changed since."
 description: "Hub and spoke content marketing: one valuable hub, many spokes pointing to it, and an email list you own. How to plan it, gate it or open it, pay for it and update it for AI search."
 author: "Mike Huber"
@@ -19,7 +19,7 @@ tags: ["hub and spoke", "content marketing", "owned audience", "lead magnet", "e
 
 A few years ago, my friend Todd Hartley interviewed me for his show at Loco Patrón, a Mexican restaurant in Scottsdale walking distance from his office at [WireBuzz](https://www.wirebuzz.com). Todd and I both speak about digital marketing all over the country, and we both live in the Phoenix area, but it's rare that we end up in the same room. He wanted to talk about one of my favorite topics: hub and spoke.
 
-At the time, I was at Vertical Measures, and hub and spoke was the foundation of everything we did in content marketing. I listened to that conversation again this week. Most of it holds up. A few things have changed, mostly because of AI. Here's what we covered, and what I'd add today.
+At the time, I was at Vertical Measures, and hub and spoke was the foundation of everything we did in content marketing. I listened to that conversation again this week. Most of it holds up. A few things have changed, mostly because of AI. Here's what we covered, and what I'd add today. If you'd rather listen, the full conversation is [Episode 170 of Todd's Video Marketing Mastery podcast](https://www.podbean.com/site/EpisodeDownload/PB97B915FYCEJ), about 34 minutes.
 
 ## What is hub and spoke content marketing?
 
@@ -201,7 +201,7 @@ If you'd like help planning your first hub, or deciding which service it should 
 
 ## Sources
 
-- Todd Hartley interview with Mike Huber, recorded in Scottsdale, Arizona, around 2018
+- [Video Marketing Mastery, Ep. 170: How to Create a Hub and Spoke Content Marketing Strategy, with Mike Huber](https://www.podbean.com/site/EpisodeDownload/PB97B915FYCEJ) (Todd Hartley, WireBuzz)
 - [PYMNTS, Domino's hits 25M active loyalty members (2020)](https://www.pymnts.com/earnings/2020/dominos-hits-25m-active-loyalty-members/)
 - [CX Dive via Yahoo Finance, Domino's loyalty program fuels carryout growth (2026)](https://finance.yahoo.com/news/domino-loyalty-program-fuels-carryout-152608410.html)
 - [The Week, Dollar Shave Club's retail disruption (2016)](https://theweek.com/articles/641015/dollar-shave-clubs-retail-disruption)

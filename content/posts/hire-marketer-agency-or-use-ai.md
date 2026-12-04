@@ -1,6 +1,6 @@
 ---
 title: "Should I Hire a Marketer, an Agency or Use AI?"
-date: "2027-01-18"
+date: "2027-03-08"
 excerpt: "Train your team, hire, automate with AI or outsource? Decide deliverable by deliverable, not role by role. Here's how to choose who owns each piece of your marketing."
 description: "Decide task by task: train your team, hire, use AI under a reviewer, or bring in a freelancer or agency. Most firms mix all four. Keep strategy in-house."
 author: "Mike Huber"
