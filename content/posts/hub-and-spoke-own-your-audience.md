@@ -115,7 +115,7 @@ A strategy answers the practical questions. What will we write about? How often 
 
 It also maps your content to the customer journey: awareness, consideration, decision and advocacy. Look for the gaps. When Todd and I talked, most of the sites we audited were full of decision content: product pages, service descriptions, the online version of the sales brochure. They expected a first-time visitor to buy right away. That's like walking up to someone at a bar and asking them to marry you. It doesn't work that way.
 
-Today I see the opposite problem as often. After a decade of blogging, plenty of businesses are heavy in awareness posts and thin on the decision and retention content that turns readers into customers. Either way, the fix is the same. Find the empty stages and fill them, and let the hub carry the consideration stage.
+That's still true today. Most businesses are heavy in decision content because they're trying to sell. What's missing is the consideration content in between, the material that helps a buyer learn how your product or service might solve their problem. That's exactly what a hub does. Keep your decision pages, and let the hub carry the consideration stage.
 
 ## What happens after someone signs up?
 
