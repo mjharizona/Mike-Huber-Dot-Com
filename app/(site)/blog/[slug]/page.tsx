@@ -4,6 +4,8 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { MDXRemote } from 'next-mdx-remote/rsc'
 import CopyCode from '@/components/CopyCode'
+import PdfOffer from '@/components/PdfOffer'
+import { POST_PDFS } from '@/lib/postPdfs'
 import { getPost, getAllSlugs, formatPostDate, ctaLabel, mfgUrl } from '@/lib/posts'
 
 // Scheduled publishing: published posts are built ahead; a post whose date arrives later renders on its first visit
@@ -90,6 +92,7 @@ export default async function BlogPostPage({ params }: Props) {
             )}
           </article>
           <CopyCode />
+          {POST_PDFS[post.slug] && <PdfOffer slug={post.slug} title={post.title} />}
 
           <aside className="author-box" aria-label="About the author">
             <Image src="/assets/mike-huber-portrait.jpg" alt="Mike Huber" width={64} height={64} />

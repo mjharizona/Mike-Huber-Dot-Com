@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description: 'What information mikehuber.com collects, how it is used, and how to have it deleted.',
 }
 
-const UPDATED = 'October 11, 2026'
+const UPDATED = 'December 4, 2026'
 
 function H({ children }: { children: React.ReactNode }) {
   return <h2>{children}</h2>
@@ -41,6 +41,10 @@ export default function PrivacyPage() {
             The assessment doesn&rsquo;t ask for your name or email. See &ldquo;The Team Readiness Assessment, in detail&rdquo; below.
           </p>
           <p>
+            <strong>When you download a blog post as a PDF:</strong> your first name, your email, which post you downloaded and
+            whether you ticked the box asking for my occasional marketing ideas by email. These are emailed to me.
+          </p>
+          <p>
             <strong>When you book a call:</strong> the booking calendar on this site is provided by Koalendar. The name,
             email and any notes you enter there go to Koalendar and to my calendar so we can meet.
           </p>
@@ -53,10 +57,11 @@ export default function PrivacyPage() {
           <H>How I use it</H>
           <ul>
             <li>To answer your message or send the audit report you asked for.</li>
+            <li>To send you occasional marketing ideas by email, only if you ticked the box asking for them when you downloaded a PDF. You can opt out at any time.</li>
             <li>To follow up about your inquiry or audit, if you agreed to that. You can tell me to stop at any time.</li>
             <li>To keep the site secure and stop spam.</li>
           </ul>
-          <p>I don&rsquo;t add you to a mailing list, and I don&rsquo;t sell, rent or trade your information.</p>
+          <p>I don&rsquo;t add you to a mailing list unless you ask to be on one, and I don&rsquo;t sell, rent or trade your information.</p>
 
           <H>The free audit, in detail</H>
           <ul>

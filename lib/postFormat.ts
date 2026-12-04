@@ -5,6 +5,7 @@
 //   > **Try this**          ... prompt / tool            -> Try this box
 //   > **Why it matters**    ... one line                 -> why-it-matters line
 //   <!-- toc -->                                         -> "In this post" jump links to every ## heading
+//   <!-- pdf --> or <!-- pdf: your line -->              -> "Get this as a PDF" link (the post must be listed in lib/postPdfs.ts)
 //   ![alt](src) then *caption* on the next line          -> figure with caption (styled in globals.css)
 // Every ## heading gets an id so jump links (and links from other posts) can point at it.
 
@@ -41,7 +42,13 @@ export function formatPostHtml(html: string): string {
   // the label sits alone on its line: close its paragraph so the body starts fresh
   out = out.replace(/<p class="box-label"><strong>([^<]+)<\/strong>(?:<br>|\n)/g, '<p class="box-label"><strong>$1</strong></p>\n<p>')
 
-  // 3. jump links
+  // 3. PDF offers: a short line and a link that opens the PDF form (components/PdfOffer.tsx)
+  out = out.replace(/<!--\s*pdf(?::\s*([\s\S]*?))?\s*-->/gi, (_m, line?: string) => {
+    const say = (line || 'This is a long read. Want it as a PDF to keep for later?').replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    return `<p class="pdf-cta"><span>${say}</span> <a class="pdf-link" href="#get-the-pdf">Download the PDF</a></p>`
+  })
+
+  // 4. jump links
   if (toc.length) {
     const items = toc.filter((t) => !/^(faq|frequently asked questions|sources)$/i.test(t.label))
     const nav = `<nav class="post-toc" aria-label="In this post"><p class="box-label"><strong>In this post</strong></p><ul>${items

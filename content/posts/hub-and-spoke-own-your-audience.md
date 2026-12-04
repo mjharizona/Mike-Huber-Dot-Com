@@ -19,7 +19,11 @@ tags: ["hub and spoke", "content marketing", "owned audience", "lead magnet", "e
 
 A few years ago, my friend Todd Hartley interviewed me for his show at Loco Patrón, a Mexican restaurant in Scottsdale walking distance from his office at [WireBuzz](https://www.wirebuzz.com). Todd and I both speak about digital marketing all over the country, and we both live in the Phoenix area, but it's rare that we end up in the same room. He wanted to talk about one of my favorite topics: hub and spoke.
 
-At the time, I was at Vertical Measures, and hub and spoke was the foundation of everything we did in content marketing. I listened to that conversation again this week. Most of it holds up. A few things have changed, mostly because of AI. Here's what we covered, and what I'd add today. If you'd rather listen, the full conversation is [Episode 170 of Todd's Video Marketing Mastery podcast](https://www.podbean.com/site/EpisodeDownload/PB97B915FYCEJ), about 34 minutes.
+At the time, I was at Vertical Measures, and hub and spoke was the foundation of everything we did in content marketing. I listened to that conversation again this week. Most of it holds up. A few things have changed, mostly because of AI. Here's what we covered, and what I'd add today.
+
+**Prefer to listen?** Hear the full 34-minute conversation on [Todd's Video Marketing Mastery podcast, Episode 170](https://www.podbean.com/site/EpisodeDownload/PB97B915FYCEJ).
+
+<!-- pdf: Rather read it later? Get this post as a PDF to keep. -->
 
 ## What is hub and spoke content marketing?
 
@@ -60,7 +64,9 @@ That matters even more now than when Todd and I talked. AI answers are taking cl
 
 If you put the hub behind a lead capture form, it grows your database. But search engines can't read it, so it will never rank. If you publish it as an open page, search engines can crawl it, rank it and, today, AI assistants can cite it. But nobody has to give you anything.
 
-There's a variant I like that gets you both. Publish the hub as a long, open article. Throughout it, add a call to action: "This is a long read. If you'd like the PDF to keep, download it here."
+There's a variant I like that gets you both. Publish the hub as a long, open article. Throughout it, add a call to action, like the ones on this page: "This is a long read. If you'd like the PDF to keep, download it here."
+
+<!-- pdf -->
 
 ![Gated, open or both: a gated hub grows your list but can't rank or be cited by AI; an open hub can rank and be cited but builds no list; an open hub with a download offer does both.](/images/blog/hub-and-spoke-own-your-audience-2.png)
 *For most businesses, open with a download offer is now the default.*
@@ -104,6 +110,8 @@ One of our clients was a golf school. Their hub stayed online for seven years. W
 **Build it to be reused.** When we made a hub, we planned the charts and graphics so they'd fit social media channels as they were. Sections became blog posts and press releases. Graphics became motion graphics videos. A 2,000-word article with 10 graphics isn't one piece of content. It's eleven. That's what makes the cost reasonable.
 
 Two more reasons to design it this way. First, nobody reads a wall of text that looks like homework. Graphics, charts and clear headings let people skim, skip and find what they need. Second, when everything shares one look, each spoke reminds people of what they've already seen instead of interrupting them with something new.
+
+<!-- pdf: Planning your own hub? Keep this post as a PDF to share with your team. -->
 
 ## Where should you start?
 
@@ -166,6 +174,8 @@ Loren Ankarlo and I cover the full method, with an updated campaign abstract and
 > ```
 >
 > Then fill in the free [Hub and Spoke Abstract template](https://marketingfieldguide.ai/templates/hub-abstract?utm_source=mikehuber.com&utm_medium=referral&utm_campaign=q1-2027&utm_content=hub-and-spoke-own-your-audience-try-this) from our book. It's the one-page brief that keeps your team, and your AI, on the same plan.
+
+<!-- pdf: Want the prompt, the graphics and the whole post in one file? -->
 
 ## FAQ
 

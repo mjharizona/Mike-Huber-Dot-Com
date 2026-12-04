@@ -135,3 +135,31 @@
 .premium-site .post-body .site-comparison-card figcaption { margin: 0.85rem 0 0; font-size: 0.9rem; line-height: 1.6; color: #64748b; }
 .premium-site .post-body .site-comparison-card figcaption a { display: block; margin-top: 0.5rem; }
 @media (max-width: 640px) { .premium-site .post-body .site-comparison { grid-template-columns: 1fr; } }
+
+/* "Download this post as a PDF" (components/PdfOffer.tsx) */
+.post-body .pdf-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 0.9rem; padding: 0.8rem 1.1rem; margin: 1.8rem 0; color: #334155; }
+.post-body .pdf-cta a.pdf-link { font-weight: 700; color: #1e3a6e; white-space: nowrap; }
+.post-body .pdf-cta a.pdf-link::before { content: "↓ "; }
+.pdf-offer { margin: 2.5rem 0 1rem; padding: 1.6rem 1.6rem 1.2rem; border-radius: 1rem; background: #eef3fb; scroll-margin-top: 6rem; }
+.pdf-offer h2 { margin: 0.2rem 0 0.5rem; font-size: 1.7rem; }
+.pdf-form { margin-top: 1rem; }
+.pdf-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+@media (max-width: 640px) { .pdf-fields { grid-template-columns: 1fr; } }
+.pdf-form label { display: block; font-size: 0.92rem; font-weight: 600; color: #1f2937; }
+.pdf-form input:not([type=checkbox]) { display: block; width: 100%; margin-top: 0.3rem; padding: 0.65rem 0.75rem; border: 1px solid #cbd5e1; border-radius: 0.5rem; font: inherit; background: #fff; }
+.pdf-form .pdf-check { display: flex; gap: 0.5rem; align-items: flex-start; font-weight: 400; margin: 0.9rem 0; }
+.pdf-form .pdf-check input { margin-top: 0.3rem; }
+.pdf-form .pdf-hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
+.pdf-note { font-size: 0.85rem; color: #64748b; margin-top: 0.8rem; }
+.pdf-error { color: #b91c1c; margin-top: 0.6rem; }
+.pdf-done { margin-top: 0.8rem; }
+.pdf-dialog { border: 0; border-radius: 1rem; padding: 0; max-width: 560px; width: calc(100% - 2rem); box-shadow: 0 20px 60px rgba(15, 23, 42, 0.3); }
+.pdf-dialog::backdrop { background: rgba(15, 23, 42, 0.55); }
+.pdf-dialog-inner { position: relative; padding: 1.8rem 1.6rem 1.4rem; }
+.pdf-dialog h2 { margin: 0 0 0.4rem; font-size: 1.6rem; }
+.pdf-close { position: absolute; top: 0.6rem; right: 0.8rem; border: 0; background: none; font-size: 1.8rem; line-height: 1; cursor: pointer; color: #64748b; }
+.pdf-form label.pdf-check { display: flex !important; flex-direction: row; justify-content: flex-start; gap: 0.55rem; font-size: 0.95rem; }
+.pdf-form label.pdf-check input[type=checkbox] { width: 1.05rem !important; height: 1.05rem; flex: 0 0 auto; margin: 0.2rem 0 0 !important; padding: 0 !important; }
+.pdf-offer p.pdf-note, .pdf-dialog p.pdf-note { font-size: 0.85rem !important; line-height: 1.45 !important; }
+.pdf-dialog-inner > p, .pdf-offer > p:not(.eyebrow) { font-size: 1rem; line-height: 1.5; }
+.pdf-form button[type=submit] { margin-top: 0.2rem; }
