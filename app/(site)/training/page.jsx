@@ -161,14 +161,32 @@ export default function Page() {
       </section>
 
       <section className="section dark">
-        <div className="wrap">
-          <p className="eyebrow light">Clients</p>
-          <h2>Organizations Mike has trained.</h2>
-          <ul className="chips">
-            {clients.map((c) => (
-              <li key={c}>{c}</li>
-            ))}
-          </ul>
+        {/* Dec 24, 2026 (Mike): Marine Corps training photo beside the client list. EXIF and GPS stripped. */}
+        <div className="wrap two-col" style={{ alignItems: 'center' }}>
+          <div>
+            <p className="eyebrow light">Clients</p>
+            <h2>Organizations Mike has trained.</h2>
+            <ul className="chips">
+              {clients.map((c) => (
+                <li key={c}>{c}</li>
+              ))}
+            </ul>
+          </div>
+          <figure style={{ margin: 0 }}>
+            <img
+              className="stage-image"
+              src="/images/training/marine-corps-8th-district-hq.jpg"
+              alt="Headquarters of the 8th Marine Corps District, with flags flying out front"
+              width="1600"
+              height="1200"
+              style={{ aspectRatio: '4 / 3', objectPosition: 'center' }}
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption className="image-label" style={{ color: '#bcc6c6' }}>
+              <span>United States Marine Corps training · Headquarters, 8th Marine Corps District</span>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
